@@ -30,7 +30,7 @@
 
 <p align="center">
   <a href="https://tryhackme.com/p/pinggu0x">
-    <img src="assets/tryhackme-profile-9a88af63432c.svg" alt="TryHackMe profile stats for pinggu0x">
+    <img src="assets/tryhackme-profile-6c865a1ef05a.svg" alt="TryHackMe profile stats for pinggu0x">
   </a>
 </p>
 
