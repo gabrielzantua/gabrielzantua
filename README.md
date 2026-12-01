@@ -28,7 +28,7 @@
 
 ## Certifications & Achievements
 
-### Professional Certifications
+### Certifications
 
 [**Oracle Cloud Infrastructure Certified Foundations Associate**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/oracle-cloud-infrastructure-certified-foundations-associate.webp) - Oracle University · Oracle certification<br>
 Issued November 23, 2026 · Valid through November 23, 2028 · [Verify with Oracle](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1849E8DFF2E30815FA87EA2175CF171C305007C2A0F5EC899A27F3F0BF7FE935)
