@@ -32,31 +32,31 @@
 
 ### Professional Certifications
 
-[**Oracle Cloud Infrastructure Certified Foundations Associate**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/oracle-cloud-infrastructure-certified-foundations-associate.webp) — Oracle University · Oracle certification<br>
+[**Oracle Cloud Infrastructure Certified Foundations Associate**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/oracle-cloud-infrastructure-certified-foundations-associate.webp) - Oracle University · Oracle certification<br>
 Issued November 23, 2026 · Valid through November 23, 2028 · [Verify with Oracle](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1849E8DFF2E30815FA87EA2175CF171C305007C2A0F5EC899A27F3F0BF7FE935)
 
 ### Cybersecurity Competitions and CTF Achievements
 
-[**Pointer Overflow CTF 2026 - Participant + Solver**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/pointer-overflow-ctf-2026-participant-solver.webp) — University of Wisconsin-Stevens Point, Center for Cybersecurity Studies and Advanced Research · Cybersecurity competition achievement<br>
+[**Pointer Overflow CTF 2026 - Participant + Solver**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/pointer-overflow-ctf-2026-participant-solver.webp) - University of Wisconsin-Stevens Point, Center for Cybersecurity Studies and Advanced Research · Cybersecurity competition achievement<br>
 Participant and challenge solver · Issued November 24, 2026 · [Verify certificate](https://pointeroverflowctf.com/verify/POCTF-2026-02771)
 
 ### Cybersecurity Training and Learning Paths
 
-- [**Introduction to Cybersecurity**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cisco-introduction-to-cybersecurity.webp) — Cisco Networking Academy · Certificate of Course Completion · Issued December 6, 2025 · [Verify](https://www.credly.com/badges/a81bc9e1-18b7-4883-ba53-2db0dac1ef8b)
-- [**Pre Security Learning Path (Legacy)**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/thm-pre-security-legacy.webp) — TryHackMe · Learning path completion · Issued December 29, 2025
-- [**Advent of Cyber 2025**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/thm-advent-of-cyber-2025.webp) — TryHackMe · Completion certificate, 24 challenges · Issued December 31, 2025
+- [**Introduction to Cybersecurity**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cisco-introduction-to-cybersecurity.webp) - Cisco Networking Academy · Certificate of Course Completion · Issued December 6, 2025 · [Verify](https://www.credly.com/badges/a81bc9e1-18b7-4883-ba53-2db0dac1ef8b)
+- [**Pre Security Learning Path (Legacy)**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/thm-pre-security-legacy.webp) - TryHackMe · Learning path completion · Issued December 29, 2025
+- [**Advent of Cyber 2025**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/thm-advent-of-cyber-2025.webp) - TryHackMe · Completion certificate, 24 challenges · Issued December 31, 2025
 
 ### Additional Technical Credentials
 
 <details>
   <summary>Show six additional credentials</summary>
 
-- [**Responsive Web Design Developer Certification**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/freecodecamp-responsive-web-design.webp) — freeCodeCamp · Developer certification · Issued October 26, 2025 · [Verify](https://freecodecamp.org/certification/gabrielzantua/responsive-web-design)
-- [**SQL and Relational Databases 101 (DB0101EN)**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cognitive-class-sql-and-relational-databases.webp) — Cognitive Class / IBM Skills Network · Course completion certificate with passing grade · Issued November 2, 2026 · [Verify](https://courses.cognitiveclass.ai/certificates/33cc8755b5d64f809b077120848e597c)
-- [**Advanced Git Workflows**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/gitmastery-advanced-git-workflows.webp) — GitMastery · Course certificate, 20 hands-on levels · Issued November 6, 2026
-- [**Introduction to Data Science**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cisco-introduction-to-data-science.webp) — Cisco Networking Academy · Certificate of Course Completion · Issued December 8, 2025 · [Verify](https://www.credly.com/badges/f771146a-7d14-4184-8334-c748810589ca)
-- [**Gemini Certified Student**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/google-gemini-certified-student.webp) — Google for Education · Student credential · Issued January 24, 2026
-- [**Hour of Code**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/codeorg-hour-of-code.webp) — Code.org / Microsoft · Certificate of Completion · Date not listed in credential data
+- [**Responsive Web Design Developer Certification**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/freecodecamp-responsive-web-design.webp) - freeCodeCamp · Developer certification · Issued October 26, 2025 · [Verify](https://freecodecamp.org/certification/gabrielzantua/responsive-web-design)
+- [**SQL and Relational Databases 101 (DB0101EN)**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cognitive-class-sql-and-relational-databases.webp) - Cognitive Class / IBM Skills Network · Course completion certificate with passing grade · Issued November 2, 2026 · [Verify](https://courses.cognitiveclass.ai/certificates/33cc8755b5d64f809b077120848e597c)
+- [**Advanced Git Workflows**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/gitmastery-advanced-git-workflows.webp) - GitMastery · Course certificate, 20 hands-on levels · Issued November 6, 2026
+- [**Introduction to Data Science**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cisco-introduction-to-data-science.webp) - Cisco Networking Academy · Certificate of Course Completion · Issued December 8, 2025 · [Verify](https://www.credly.com/badges/f771146a-7d14-4184-8334-c748810589ca)
+- [**Gemini Certified Student**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/google-gemini-certified-student.webp) - Google for Education · Student credential · Issued January 24, 2026
+- [**Hour of Code**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/codeorg-hour-of-code.webp) - Code.org / Microsoft · Certificate of Completion · Date not listed in credential data
 
 </details>
 
