@@ -14,8 +14,6 @@
   </a>
 </p>
 
-<p align="center"><a href="https://gabrielzantua.github.io/resume/">Web resume</a></p>
-
 ## Areas I'm exploring
 
 - Linux systems and configuration
