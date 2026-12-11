@@ -37,7 +37,7 @@ Issued November 23, 2026 · Valid through November 23, 2028 · [Verify with Orac
 
 ### Cybersecurity Competitions and CTF Achievements
 
-[**Pointer Overflow CTF 2026 - Participant + Solver**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/pointer-overflow-ctf-2026-participant-solver.webp) - University of Wisconsin-Stevens Point, Center for Cybersecurity Studies and Advanced Research · Cybersecurity competition achievement<br>
+[**Pointer Overflow CTF 2026 - Participant + Solver**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/pointer-overflow-ctf-2026-participant-solver.webp) — University of Wisconsin-Stevens Point, Center for Cybersecurity Studies and Advanced Research · Cybersecurity competition achievement<br>
 Participant and challenge solver · Issued November 24, 2026 · [Verify certificate](https://pointeroverflowctf.com/verify/POCTF-2026-02771)
 
 [**TUCTF26 - Certificate of Completion**](assets/certificates/tuctf26-certificate-of-completion.pdf) — TUCTF · Cybersecurity competition achievement<br>
