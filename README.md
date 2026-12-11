@@ -37,13 +37,13 @@ Issued November 23, 2026 · Valid through November 23, 2028 · [Verify with Orac
 
 ### Cybersecurity Competitions and CTF Achievements
 
-[**Pointer Overflow CTF 2026 - Participant + Solver**](assets/certificates/pointer-overflow-ctf-2026-participant-solver.png) - University of Wisconsin-Stevens Point, Center for Cybersecurity Studies and Advanced Research · Cybersecurity competition achievement<br>
+[**Pointer Overflow CTF 2026 - Participant + Solver**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua/main/assets/certificates/pointer-overflow-ctf-2026-participant-solver.png) - University of Wisconsin-Stevens Point, Center for Cybersecurity Studies and Advanced Research · Cybersecurity competition achievement<br>
 Participant and challenge solver · Issued November 24, 2026 · [Verify certificate](https://pointeroverflowctf.com/verify/POCTF-2026-02771)
 
-[**TUCTF26 - Certificate of Completion**](assets/certificates/tuctf26-certificate-of-completion.png) - TUCTF · Cybersecurity competition achievement<br>
+[**TUCTF26 - Certificate of Completion**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua/main/assets/certificates/tuctf26-certificate-of-completion.png) - TUCTF · Cybersecurity competition achievement<br>
 Competed as a member of `cyb3rtux`; team placed 97th overall and 55th in the University bracket · Issued December 6, 2026
 
-[**Human vs Machine 01 - Team Finisher**](assets/certificates/human-vs-machine-01-certificate.png) - OpenPandora Arena · Cybersecurity competition achievement<br>
+[**Human vs Machine 01 - Team Finisher**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua/main/assets/certificates/human-vs-machine-01-certificate.png) - OpenPandora Arena · Cybersecurity competition achievement<br>
 Team `cyb3rtux` placed 107th of 213 teams overall and 27th in the Pure Human Division; solved 29 challenges · Issued December 11, 2026 · [Verify certificate (ID P-HVM01-5BF0FD0E · code DE41E1537E)](https://tools.openpandora.tech/certificates.html)
 
 ### Cybersecurity Training and Learning Paths
