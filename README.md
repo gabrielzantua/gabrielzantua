@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://gabrielzantua.github.io/">
-    <img src="assets/blog-button-1565f643f825.svg" width="280" height="56" alt="Explore My Blog">
+    <img src="assets/technical-portfolio-button-c701e66cd269.svg" width="280" height="56" alt="Technical Portfolio">
   </a>
 </p>
 
