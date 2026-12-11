@@ -35,7 +35,7 @@
 [**Oracle Cloud Infrastructure Certified Foundations Associate**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/oracle-cloud-infrastructure-certified-foundations-associate.webp) - Oracle University · Oracle certification<br>
 Issued November 23, 2026 · Valid through November 23, 2028 · [Verify with Oracle](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1849E8DFF2E30815FA87EA2175CF171C305007C2A0F5EC899A27F3F0BF7FE935)
 
-### Cybersecurity Competitions and CTF Achievements
+### Capture the Flag (CTF) Competitions
 
 [**Pointer Overflow CTF 2026 - Participant + Solver**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua/main/assets/certificates/pointer-overflow-ctf-2026-participant-solver.png) - University of Wisconsin-Stevens Point, Center for Cybersecurity Studies and Advanced Research · Cybersecurity competition achievement<br>
 Participant and challenge solver · Issued November 24, 2026 · [Verify certificate](https://pointeroverflowctf.com/verify/POCTF-2026-02771)
