@@ -35,6 +35,9 @@
 [**Oracle Cloud Infrastructure Certified Foundations Associate**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/oracle-cloud-infrastructure-certified-foundations-associate.webp) - Oracle University · Oracle certification<br>
 Issued November 23, 2026 · Valid through November 23, 2028 · [Verify with Oracle](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1849E8DFF2E30815FA87EA2175CF171C305007C2A0F5EC899A27F3F0BF7FE935)
 
+[**Oracle Cloud Infrastructure Certified AI Foundations Associate**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/oracle-cloud-infrastructure-certified-ai-foundations-associate.webp) - Oracle University · Oracle certification<br>
+Issued December 12, 2026 · Valid through December 12, 2028 · [Verify with Oracle](https://catalog-education.oracle.com/pls/certview/sharebadge?id=0248675A10F3CA856294DBEFB3F688FAFF512B4144495ACDE533B39F16FB949E)
+
 [**Oracle AI Database Certified Foundations Associate**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/oracle-ai-database-certified-foundations-associate.webp) - Oracle · Oracle certification<br>
 Issued December 7, 2026 · Valid through December 7, 2028 · [Verify with Oracle](https://catalog-education.oracle.com/ords/certview/sharebadge?id=2CA38A9C165C7166590094D851F213533CBAD65A1A8B6C3D1782CE61C0D08A5A)
 
