@@ -82,7 +82,7 @@ My public technical notes include [Networking Notes](https://gabrielzantua.githu
 
 <p align="center">
   <a href="https://tryhackme.com/p/pinggu0x">
-    <img src="assets/tryhackme-profile-75afadbc99e4.svg" alt="TryHackMe profile stats for pinggu0x">
+    <img src="assets/tryhackme-profile-0985c7d8d0ce.svg" alt="TryHackMe profile stats for pinggu0x">
   </a>
 </p>
 
