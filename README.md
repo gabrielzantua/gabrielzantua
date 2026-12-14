@@ -51,7 +51,7 @@ Issued December 12, 2026 · Valid through December 12, 2028 · [Verify with Orac
 [**Oracle AI Database Certified Foundations Associate**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/oracle-ai-database-certified-foundations-associate.webp) - Oracle · Oracle certification<br>
 Issued December 7, 2026 · Valid through December 7, 2028 · [Verify with Oracle](https://catalog-education.oracle.com/ords/certview/sharebadge?id=2CA38A9C165C7166590094D851F213533CBAD65A1A8B6C3D1782CE61C0D08A5A)
 
-[**SQL and Relational Databases 101 (DB0101EN)**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cognitive-class-sql-and-relational-databases.webp) - Cognitive Class / IBM Skills Network · Course completion certificate with passing grade<br>
+[**SQL and Relational Databases 101 (DB0101EN)**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cognitive-class-sql-and-relational-databases.webp) - Cognitive Class / IBM Skills Network<br>
 Issued November 2, 2026 · [Verify](https://courses.cognitiveclass.ai/certificates/33cc8755b5d64f809b077120848e597c)
 
 ### Capture the Flag (CTF) Competitions
