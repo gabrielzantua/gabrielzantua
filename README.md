@@ -78,6 +78,8 @@ I practice in authorized labs through [TryHackMe](https://tryhackme.com/p/pinggu
 
 My public technical notes include [Networking Notes](https://gabrielzantua.github.io/collections/networking/).
 
+In [Building an Isolated Cybersecurity Homelab on NixOS](https://gabrielzantua.github.io/posts/cybersecurity-homelab/), I document the design, implementation and validation of an isolated KVM and libvirt lab with a Debian server, a Kali workstation, baseline snapshots and a tested restore. The configuration and validation matrix are in the [GitHub repository](https://github.com/gabrielzantua/cybersecurity-homelab).
+
 ## TryHackMe
 
 <p align="center">
