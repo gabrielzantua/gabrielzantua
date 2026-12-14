@@ -14,10 +14,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/gabriel-z-95831644a/">LinkedIn</a> · <a href="mailto:gabriel.zantua0x@gmail.com">gabriel.zantua0x@gmail.com</a>
-</p>
-
 ## Featured project
 
 <p align="center">
@@ -98,6 +94,10 @@ Issued December 31, 2025
 I practice in authorized labs through [TryHackMe](https://tryhackme.com/p/pinggu0x), [OverTheWire](https://overthewire.org/wargames/), [picoCTF](https://picoctf.org/), and [pwn.college](https://pwn.college/), focusing on Linux enumeration, privilege-escalation concepts, networking, and CTF challenges.
 
 My public technical notes include [Networking Notes](https://gabrielzantua.github.io/collections/networking/).
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/gabriel-z-95831644a/) · [gabriel.zantua0x@gmail.com](mailto:gabriel.zantua0x@gmail.com)
 
 ## TryHackMe
 
