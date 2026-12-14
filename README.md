@@ -51,6 +51,9 @@ Issued December 12, 2026 · Valid through December 12, 2028 · [Verify with Orac
 [**Oracle AI Database Certified Foundations Associate**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/oracle-ai-database-certified-foundations-associate.webp) - Oracle · Oracle certification<br>
 Issued December 7, 2026 · Valid through December 7, 2028 · [Verify with Oracle](https://catalog-education.oracle.com/ords/certview/sharebadge?id=2CA38A9C165C7166590094D851F213533CBAD65A1A8B6C3D1782CE61C0D08A5A)
 
+[**SQL and Relational Databases 101 (DB0101EN)**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cognitive-class-sql-and-relational-databases.webp) - Cognitive Class / IBM Skills Network · Course completion certificate with passing grade<br>
+Issued November 2, 2026 · [Verify](https://courses.cognitiveclass.ai/certificates/33cc8755b5d64f809b077120848e597c)
+
 ### Capture the Flag (CTF) Competitions
 
 [**Pointer Overflow CTF 2026 - Participant + Solver**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua/main/assets/certificates/pointer-overflow-ctf-2026-participant-solver.png) - University of Wisconsin-Stevens Point, Center for Cybersecurity Studies and Advanced Research · Cybersecurity competition achievement<br>
@@ -71,10 +74,9 @@ Team `cyb3rtux` placed 107th of 213 teams overall and 27th in the Pure Human Div
 ### Additional Technical Credentials
 
 <details>
-  <summary>Show six additional credentials</summary>
+  <summary>Show five additional credentials</summary>
 
 - [**Responsive Web Design Developer Certification**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/freecodecamp-responsive-web-design.webp) - freeCodeCamp · Developer certification · Issued October 26, 2025 · [Verify](https://freecodecamp.org/certification/gabrielzantua/responsive-web-design)
-- [**SQL and Relational Databases 101 (DB0101EN)**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cognitive-class-sql-and-relational-databases.webp) - Cognitive Class / IBM Skills Network · Course completion certificate with passing grade · Issued November 2, 2026 · [Verify](https://courses.cognitiveclass.ai/certificates/33cc8755b5d64f809b077120848e597c)
 - [**Advanced Git Workflows**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/gitmastery-advanced-git-workflows.webp) - GitMastery · Course certificate, 20 hands-on levels · Issued November 6, 2026
 - [**Introduction to Data Science**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cisco-introduction-to-data-science.webp) - Cisco Networking Academy · Certificate of Course Completion · Issued December 8, 2025 · [Verify](https://www.credly.com/badges/f771146a-7d14-4184-8334-c748810589ca)
 - [**Gemini Certified Student**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/google-gemini-certified-student.webp) - Google for Education · Student credential · Issued January 24, 2026
