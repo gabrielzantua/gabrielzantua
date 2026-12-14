@@ -67,9 +67,14 @@ Team `cyb3rtux` placed 107th of 213 teams overall and 27th in the Pure Human Div
 
 ### Cybersecurity Training and Learning Paths
 
-- [**Introduction to Cybersecurity**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cisco-introduction-to-cybersecurity.webp) - Cisco Networking Academy · Certificate of Course Completion · Issued December 6, 2025 · [Verify](https://www.credly.com/badges/a81bc9e1-18b7-4883-ba53-2db0dac1ef8b)
-- [**Pre Security Learning Path (Legacy)**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/thm-pre-security-legacy.webp) - TryHackMe · Learning path completion · Issued December 29, 2025
-- [**Advent of Cyber 2025**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/thm-advent-of-cyber-2025.webp) - TryHackMe · Completion certificate, 24 challenges · Issued December 31, 2025
+[**Introduction to Cybersecurity**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/cisco-introduction-to-cybersecurity.webp) - Cisco Networking Academy · Certificate of Course Completion<br>
+Issued December 6, 2025 · [Verify](https://www.credly.com/badges/a81bc9e1-18b7-4883-ba53-2db0dac1ef8b)
+
+[**Pre Security Learning Path (Legacy)**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/thm-pre-security-legacy.webp) - TryHackMe · Learning path completion<br>
+Issued December 29, 2025
+
+[**Advent of Cyber 2025**](https://raw.githubusercontent.com/gabrielzantua/gabrielzantua.github.io/main/assets/img/certificates/thm-advent-of-cyber-2025.webp) - TryHackMe · Completion certificate, 24 challenges<br>
+Issued December 31, 2025
 
 ### Additional Technical Credentials
 
