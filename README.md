@@ -14,6 +14,10 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/gabriel-z-95831644a/">LinkedIn</a> · <a href="mailto:gabriel.zantua0x@gmail.com">gabriel.zantua0x@gmail.com</a>
+</p>
+
 ## Featured project
 
 <p align="center">
