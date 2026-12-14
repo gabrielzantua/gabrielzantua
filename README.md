@@ -14,6 +14,16 @@
   </a>
 </p>
 
+## Featured project
+
+<p align="center">
+  <a href="https://gabrielzantua.github.io/posts/cybersecurity-homelab/">
+    <img src="assets/cybersecurity-homelab-design.png" width="640" alt="Design of an isolated homelab: Debian and Kali VMs on a dedicated bridge, with the host firewall and forwarding disabled and no route to the home network">
+  </a>
+</p>
+
+<p align="center"><a href="https://gabrielzantua.github.io/posts/cybersecurity-homelab/"><strong>Building an Isolated Cybersecurity Homelab on NixOS</strong></a><br>A Debian server and a Kali workstation on an isolated, tested network, with documented validation and recovery.</p>
+
 ## Areas I'm exploring
 
 - Linux systems and configuration
@@ -77,8 +87,6 @@ Team `cyb3rtux` placed 107th of 213 teams overall and 27th in the Pure Human Div
 I practice in authorized labs through [TryHackMe](https://tryhackme.com/p/pinggu0x), [OverTheWire](https://overthewire.org/wargames/), [picoCTF](https://picoctf.org/), and [pwn.college](https://pwn.college/), focusing on Linux enumeration, privilege-escalation concepts, networking, and CTF challenges.
 
 My public technical notes include [Networking Notes](https://gabrielzantua.github.io/collections/networking/).
-
-In [Building an Isolated Cybersecurity Homelab on NixOS](https://gabrielzantua.github.io/posts/cybersecurity-homelab/), I document the design, implementation and validation of an isolated KVM and libvirt lab with a Debian server, a Kali workstation, baseline snapshots and a tested restore. The configuration and validation matrix are in the [GitHub repository](https://github.com/gabrielzantua/cybersecurity-homelab).
 
 ## TryHackMe
 
