@@ -69,7 +69,7 @@ def normalize_profile(data: dict) -> dict:
         raise ValueError("TryHackMe returned a different or private profile")
 
     metrics = {}
-    for field in ("level", "totalPoints", "completedRoomsNumber", "badgesNumber", "streak"):
+    for field in ("level", "totalPoints", "completedRoomsNumber", "badgesNumber", "largestStreak"):
         value = data.get(field)
         if type(value) is not int or value < 0:
             raise ValueError(f"TryHackMe returned an invalid {field}")
@@ -109,7 +109,7 @@ def render_badge(data: dict) -> str:
         ("ROOMS", f"{profile['completedRoomsNumber']:,}", None),
         ("POINTS", f"{profile['totalPoints']:,}", None),
         ("BADGES", f"{profile['badgesNumber']:,}", None),
-        ("STREAK", f"{profile['streak']:,} DAYS", None),
+        ("BEST STREAK", f"{profile['largestStreak']:,} DAYS", None),
     )
 
     cards = []
@@ -132,7 +132,7 @@ def render_badge(data: dict) -> str:
     title = html.escape(f"TryHackMe profile badge for {USERNAME}: {level_name} ({level_code})", quote=True)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="226" viewBox="0 0 960 226" role="img" aria-labelledby="title desc">
 <title id="title">{title}</title>
-<desc id="desc">{level_name}, level {level_code}, {profile['completedRoomsNumber']} rooms, {profile['totalPoints']} points, {profile['badgesNumber']} badges, and a {profile['streak']} day streak.</desc>
+<desc id="desc">{level_name}, level {level_code}, {profile['completedRoomsNumber']} rooms, {profile['totalPoints']} points, {profile['badgesNumber']} badges, and a highest streak of {profile['largestStreak']} days.</desc>
 <defs>
   <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#a8e63f"/>
